@@ -1,11 +1,11 @@
-import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js';
-
 const canvas = document.querySelector('#hero-canvas');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const finePointer = window.matchMedia('(pointer: fine)').matches;
 
 try {
-  if (canvas && !reducedMotion) {
+  if (canvas && !reducedMotion && finePointer && window.innerWidth >= 768) {
+    // Keep the heavy 3D engine off touch/mobile devices to protect mobile loading performance.
+    const THREE = await import('https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js');
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
     camera.position.set(0, 0, 8.8);
