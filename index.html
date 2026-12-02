@@ -59,8 +59,7 @@
 <nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center gap-2" href="#top" aria-label="Abdul Qavi home">
-      <img class="brand-mark" src="/assets/images/newlogo" alt="" width="38" height="38">
-      <span>Abdul Qavi<span class="text-secondary">.</span></span>
+      <span class="brand-wordmark">Abdul <b>Qavi</b><i>.</i></span>
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
       <i class="bi bi-list fs-2"></i>
@@ -100,8 +99,19 @@
           </div>
         </div>
         <div class="col-lg-6">
-          <div class="hero-canvas-wrap" aria-label="Abstract interactive 3D sculpture representing connected digital systems">
-            <canvas id="hero-canvas" role="img" aria-label="Animated abstract 3D metallic sculpture with orange and silver geometric forms"></canvas>
+          <div class="hero-orb-wrapper" role="img" aria-label="Abdul Qavi, full-stack developer">
+            <svg class="hero-orb-swoosh" viewBox="0 0 500 500" aria-hidden="true">
+              <defs><linearGradient id="orbLine" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#f97316" stop-opacity="0"/><stop offset="50%" stop-color="#f97316" stop-opacity=".8"/><stop offset="100%" stop-color="#fb923c" stop-opacity="0"/></linearGradient></defs>
+              <circle cx="250" cy="250" r="228" stroke="url(#orbLine)" stroke-width="1.5"/>
+              <path d="M35 280C90 420 340 465 465 340" stroke="url(#orbLine)" stroke-width="2"/>
+              <path d="M60 150C140 35 360 35 445 165" stroke="url(#orbLine)" stroke-width="1.2"/>
+            </svg>
+            <div class="hero-orb-ring">
+              <div class="orb-monogram" aria-hidden="true"><span>A</span><b>Q</b></div>
+              <div class="orb-name">Abdul Qavi</div>
+              <div class="orb-role">FULL-STACK DEVELOPER</div>
+              <span class="orb-accent-line"></span>
+            </div>
             <span class="hero-orbit-label">Ideas · Systems · Experiences</span>
           </div>
         </div>
