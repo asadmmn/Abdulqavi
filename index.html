@@ -43,15 +43,22 @@
     "knowsAbout":["Laravel","PHP","WordPress","WooCommerce","React.js","Vue.js","REST APIs","MySQL","PostgreSQL","Bootstrap","Material UI","JavaScript","AI API integrations","n8n workflow automation"]
   }
   </script>
-  <!-- Google Analytics remains consent-gated: analytics is denied until a visitor accepts. -->
+  <!-- Load Google Analytics only after a visitor accepts optional analytics cookies. -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
     gtag('js',new Date());
-    gtag('config','G-3MN5ZTWM1E');
+    window.loadPortfolioAnalytics = function(){
+      if(window.portfolioAnalyticsLoaded) return;
+      window.portfolioAnalyticsLoaded = true;
+      gtag('config','G-3MN5ZTWM1E');
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-3MN5ZTWM1E';
+      document.head.appendChild(script);
+    };
   </script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-3MN5ZTWM1E"></script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main-content">Skip to content</a>
