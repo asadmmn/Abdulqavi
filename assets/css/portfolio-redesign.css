@@ -118,3 +118,7 @@ body{background:var(--paper);color:var(--ink);font-family:var(--font)}
   .project-content{padding:19px}
 }
 @media(prefers-reduced-motion:reduce){.hero-orb-swoosh{animation:none}}
+
+/* Keep small testimonial text and its link readable on the dark review panel. */
+#reviews .small.text-secondary{color:#c4c4cc!important}
+#reviews .small a{color:#ffb36b;text-decoration:underline;text-underline-offset:3px}
