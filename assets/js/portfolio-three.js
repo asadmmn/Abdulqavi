@@ -143,12 +143,14 @@ if(cookiePanel){
   cookiePanel.hidden=!!savedConsent;
   if(savedConsent==='yes'&&window.gtag){
     window.gtag('consent','update',{analytics_storage:'granted'});
+    if(window.loadPortfolioAnalytics) window.loadPortfolioAnalytics();
   }
   document.querySelectorAll('[data-consent]').forEach(button=>{
     button.addEventListener('click',()=>{
       const choice=button.dataset.consent;
       try{localStorage.setItem('cc',choice);}catch(error){}
       if(window.gtag)window.gtag('consent','update',{analytics_storage:choice==='yes'?'granted':'denied'});
+      if(choice==='yes'&&window.loadPortfolioAnalytics) window.loadPortfolioAnalytics();
       cookiePanel.hidden=true;
     });
   });
